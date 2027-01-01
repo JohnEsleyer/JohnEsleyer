@@ -4,7 +4,7 @@
 
 Note: The following list helps me keep track of my projects easier. Feel free to view or ignore them. Most of the projects are built using AI and I am not pretending they are not. I repeat: the tools below are not intended for general use, they are solely for my own use, so please do not expect long-term commitments.
 
-- [ube-wasm](https://github.com/JohnEsleyer/ube-wasm) - Ube is a statically typed, memory-safe systems language that compiles directly to WebAssembly bytecode with no external compiler toolchain — no Clang, LLVM, GCC, Zig, or Emscripten.
+- [ube](https://github.com/JohnEsleyer/ube) - A contract-walled, typed-flow programming language designed so codebases never become a black box in the age of AI.
 - [skiff](https://github.com/JohnEsleyer/skiff) - zero-agent desktop deployment engine for low-end VPSs. Wails (Go) + React app that builds locally and ships atomic releases over plain SSH.
 - [bifrost](https://github.com/JohnEsleyer/bifrost) - Zero-lag, non-interactive SSH gateway that lets AI agents run commands on a remote VPS
 - [navi](https://github.com/JohnEsleyer/navi) - Navi is a cost-optimized, low-latency AI harness written in Go.
